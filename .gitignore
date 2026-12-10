@@ -1,0 +1,11 @@
+.DS_Store
+*.command
+*.tar.gz
+*.pdf
+*.docx
+_to_delete/
+run_log.txt
+capture_step.txt
+lab2-terraform-docker/captures.sh
+lab2-terraform-docker/run_lab.sh
+lab2-terraform-docker/evidence/
